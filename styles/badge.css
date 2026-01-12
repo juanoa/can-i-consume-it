@@ -1,0 +1,172 @@
+/* Can I Consume It - Reading Level Badge */
+/* Scoped styles to avoid conflicts with GoodReads */
+
+#cici-reading-level-badge {
+  /* Reset */
+  all: initial;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Layout */
+  display: inline-flex !important;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  padding: 10px 16px;
+
+  /* Appearance */
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* Typography */
+  font-size: 14px;
+  color: #333;
+  line-height: 1;
+}
+
+#cici-reading-level-badge * {
+  box-sizing: border-box;
+}
+
+/* Level indicator circle */
+.cici-badge__level {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 13px;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+/* Level colors - semantic progression from easy to advanced */
+.cici-badge__level--a1 {
+  background: linear-gradient(135deg, #4CAF50, #66BB6A);
+}
+
+.cici-badge__level--a2 {
+  background: linear-gradient(135deg, #8BC34A, #9CCC65);
+}
+
+.cici-badge__level--b1 {
+  background: linear-gradient(135deg, #FFC107, #FFCA28);
+}
+
+.cici-badge__level--b2 {
+  background: linear-gradient(135deg, #FF9800, #FFB74D);
+}
+
+.cici-badge__level--c1 {
+  background: linear-gradient(135deg, #F44336, #EF5350);
+}
+
+.cici-badge__level--c2 {
+  background: linear-gradient(135deg, #9C27B0, #AB47BC);
+}
+
+/* Label text */
+.cici-badge__label {
+  color: #555;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cici-badge__text {
+  color: #666;
+  font-size: 13px;
+}
+
+/* Confidence indicator */
+.cici-badge__confidence {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.cici-badge__confidence--high {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.cici-badge__confidence--medium {
+  background: #FFF3E0;
+  color: #E65100;
+}
+
+.cici-badge__confidence--low {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+/* Loading state */
+.cici-badge--loading {
+  opacity: 0.9;
+}
+
+.cici-badge__spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e0e0e0;
+  border-top-color: #4CAF50;
+  border-radius: 50%;
+  animation: cici-spin 0.8s linear infinite;
+}
+
+@keyframes cici-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error state */
+.cici-badge--error {
+  border-color: #FFCDD2;
+  background: #FFEBEE;
+}
+
+.cici-badge--error .cici-badge__text {
+  color: #C62828;
+}
+
+.cici-badge__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #F44336;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Tooltip styling (uses native title attribute) */
+#cici-reading-level-badge[title] {
+  cursor: help;
+}
+
+/* Hover effect */
+#cici-reading-level-badge:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Dark mode support (if GoodReads ever adds it) */
+@media (prefers-color-scheme: dark) {
+  #cici-reading-level-badge {
+    background: #2d2d2d;
+    border-color: #444;
+    color: #e0e0e0;
+  }
+
+  .cici-badge__label,
+  .cici-badge__text {
+    color: #bbb;
+  }
+}

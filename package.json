@@ -1,0 +1,19 @@
+{
+  "name": "can-i-consume-it",
+  "version": "1.0.0",
+  "description": "Chrome extension to show Cambridge reading level for GoodReads books",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.js --watch",
+    "build": "node esbuild.config.js --prod",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "esbuild": "^0.24.2",
+    "esbuild-plugin-copy": "^2.1.1",
+    "typescript": "^5.7.2"
+  },
+  "author": "",
+  "license": "MIT"
+}

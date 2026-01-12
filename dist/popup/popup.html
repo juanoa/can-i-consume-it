@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can I Consume It?</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header class="popup__header">
+      <h1 class="popup__title">Reading Level</h1>
+      <p class="popup__subtitle">Cambridge CEFR for GoodReads</p>
+    </header>
+
+    <section class="popup__section">
+      <label for="apiKey" class="popup__label">OpenAI API Key</label>
+      <div class="popup__input-group">
+        <input
+          type="password"
+          id="apiKey"
+          class="popup__input"
+          placeholder="sk-..."
+          autocomplete="off"
+        >
+        <button id="toggleKey" class="popup__button popup__button--icon" title="Show/Hide">
+          <span id="toggleIcon">👁</span>
+        </button>
+      </div>
+      <button id="saveKey" class="popup__button popup__button--primary">Save Key</button>
+      <p id="keyStatus" class="popup__status"></p>
+    </section>
+
+    <hr class="popup__divider">
+
+    <section class="popup__section">
+      <div class="popup__info-row">
+        <span class="popup__label">Cached analyses:</span>
+        <span id="cacheCount" class="popup__value">0</span>
+      </div>
+      <button id="clearCache" class="popup__button">Clear Cache</button>
+    </section>
+
+    <footer class="popup__footer">
+      <p class="popup__hint">Visit a book page on GoodReads to see its reading level</p>
+    </footer>
+  </div>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
