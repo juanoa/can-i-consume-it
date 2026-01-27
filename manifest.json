@@ -3,10 +3,7 @@
   "name": "Can I Consume It - Reading Level",
   "version": "1.0.0",
   "description": "Shows Cambridge English reading level (A1-C2) for books on GoodReads",
-  "permissions": [
-    "storage",
-    "activeTab"
-  ],
+  "permissions": ["storage", "activeTab"],
   "host_permissions": [
     "https://www.goodreads.com/*",
     "https://api.openai.com/*"
@@ -15,6 +12,7 @@
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     }
@@ -33,6 +31,7 @@
   ],
   "icons": {
     "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   }
